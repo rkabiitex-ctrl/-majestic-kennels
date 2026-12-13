@@ -1,1 +1,1 @@
-# -majestic-kennels
+# majestic-kennels
