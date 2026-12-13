@@ -9,3 +9,30 @@
 .page-step:disabled{opacity:.38;cursor:not-allowed;background:#f0eee8}
 .page-status{text-align:center;margin:13px auto 0;color:#737b73;font-size:11px;letter-spacing:.35px}
 @media(max-width:520px){.breed-pagination{gap:7px;margin-top:28px}.page-step{padding:0 11px;min-height:42px;font-size:11px}.page-number{width:38px;min-height:42px}.page-status{font-size:10px}}
+
+
+/* Majestic Kennels gallery refinement */
+.breed-page{background:#f3f1e9}
+.breed-page-header{min-height:72px;background:linear-gradient(105deg,#14251d,#20372a 65%,#17271f);padding-top:18px;padding-bottom:18px}
+.breed-page-header>span{color:#d7bd8b}
+.breed-gallery{padding-top:64px}
+.gallery-heading{margin-bottom:34px}
+.gallery-heading h2{font-size:clamp(44px,6vw,72px);letter-spacing:-2.2px}
+.gallery-heading p{font-size:15px}
+.gallery-tools{max-width:1400px;margin-bottom:24px}
+.gallery-tools input,.gallery-tools select{min-height:50px;border-radius:7px}
+.breed-grid{gap:24px;align-items:stretch}
+.breed-card{border:1px solid #e3dfd3;border-radius:11px;box-shadow:0 8px 26px rgba(27,43,33,.07);display:flex;flex-direction:column}
+.breed-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(27,43,33,.13)}
+.breed-photo{height:260px;background:#e8e8df}
+.breed-photo img{padding:8px;background:linear-gradient(145deg,#eeeee7,#e2e5dc)}
+.breed-info{padding:21px 21px 19px;display:flex;flex:1;flex-direction:column}
+.breed-info h3{font-size:25px;line-height:1.12}
+.breed-info p{font-size:13px;min-height:64px}
+.breed-details{margin-top:auto;padding-top:15px}
+.breed-pagination{margin-top:42px}
+.page-step,.page-number{border-radius:7px}
+.gallery-note{font-size:12px}
+@media(max-width:1100px){.breed-photo{height:235px}}
+@media(max-width:760px){.breed-grid{gap:16px}.breed-photo{height:210px}.breed-info h3{font-size:22px}}
+@media(max-width:520px){.breed-gallery{padding-top:46px}.breed-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.breed-photo{height:170px}.breed-info{padding:13px}.breed-info h3{font-size:19px}.breed-info p{font-size:11.5px;min-height:88px}.breed-details{font-size:10px}.breed-page-header{padding:16px;letter-spacing:1.4px}.breed-page-header .back-home{font-size:12px}}
