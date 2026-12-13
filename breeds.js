@@ -1,7 +1,6 @@
 document.addEventListener("DOMContentLoaded",()=>{
   const usedImages=new Set();
   const excluded=/close.?up|head.?shot|head.?only|portrait|face|puppy|logo|coat.?of.?arms|diagram|drawing|illustration|statue|toy|plush|painting|poster|icon|collage|montage|group|pack|litter|multiple|two dogs|three dogs|four dogs|several dogs|dogs together|dog show|dog team/i;
-  const fullBodyClues=/standing|full.?body|whole.?body|side.?view|profile|walking/i;
   const aliases={"Dobermann":["dobermann","doberman"],"Belgian Malinois":["belgian malinois","malinois"]};
   const normalise=value=>value.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
   async function loadPhoto(img){
@@ -16,8 +15,7 @@ document.addEventListener("DOMContentLoaded",()=>{
           const info=page.imageinfo?.[0];if(!info?.thumburl||!info?.descriptionurl||info.width<700||info.height<450)return false;
           const title=normalise(page.title||""),caption=normalise(info.extmetadata?.ImageDescription?.value||"");
           const breedMatch=terms.some(term=>title.includes(normalise(term))||caption.includes(normalise(term)));
-          const fullBodyMatch=fullBodyClues.test(title)||fullBodyClues.test(caption);
-          return breedMatch&&fullBodyMatch&&!excluded.test(title)&&!excluded.test(caption)&&!usedImages.has(info.thumburl);
+          return breedMatch&&!excluded.test(title)&&!excluded.test(caption)&&!usedImages.has(info.thumburl);
         });
         if(!match)continue;
         const info=match.imageinfo[0];usedImages.add(info.thumburl);img.src=info.thumburl;img.alt=breed+" — full-body dog photograph";img.classList.add("photo-ready");
