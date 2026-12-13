@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#03190f">
+<title>Dog Breed Gallery | Majestic Kennels</title>
+<meta name="description" content="Explore dog breeds with photographs and practical breed profiles from Majestic Kennels.">
+<link rel="stylesheet" href="breeds.css?v=1">
+</head>
+<body class="breed-page">
+<header class="breed-page-header">
+  <a href="index.html" class="back-home">← Majestic Kennels Home</a>
+  <span>LEARN • CARE • ADOPT</span>
+</header>
+<main>
+<section class="breed-gallery" id="breeds">
+  <div class="gallery-heading">
+    <span class="gallery-eyebrow">THE MAJESTIC COLLECTION</span>
+    <h2>Discover Dog Breeds</h2>
+    <p>Explore the beauty, character and unique qualities of dogs loved around the world and in Uganda.</p>
+  </div>
+
+  <div class="gallery-tools">
+    <input id="breedSearch" type="search" placeholder="Search for a dog breed...">
+    <select id="breedFilter" aria-label="Filter by dog size">
+      <option value="all">All sizes</option>
+      <option value="small">Small dogs</option>
+      <option value="medium">Medium dogs</option>
+      <option value="large">Large dogs</option>
+    </select>
+  </div>
+
+  <div class="breed-grid" id="breedGrid">
+
+    <article class="breed-card" data-name="German Shepherd" data-size="large">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/germanshepherd/images/random" alt="German Shepherd" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">LARGE BREED</span><h3>German Shepherd</h3><p>Intelligent, loyal and courageous. A popular working and family companion.</p><button class="breed-details" data-details="German Shepherd|Large|Intelligent, loyal and protective. Needs daily exercise, training, socialisation and regular grooming.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Rottweiler" data-size="large">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/rottweiler/images/random" alt="Rottweiler" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">LARGE BREED</span><h3>Rottweiler</h3><p>Confident, powerful and devoted to its family.</p><button class="breed-details" data-details="Rottweiler|Large|A confident and devoted breed. Requires responsible ownership, early socialisation, consistent reward-based training and exercise.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Doberman" data-size="large">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/doberman/images/random" alt="Doberman" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">LARGE BREED</span><h3>Doberman</h3><p>Alert, athletic and highly intelligent.</p><button class="breed-details" data-details="Doberman|Large|An athletic and intelligent dog. Needs companionship, structured training, exercise and regular health care.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Labrador Retriever" data-size="large">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/labrador/images/random" alt="Labrador Retriever" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">LARGE BREED</span><h3>Labrador Retriever</h3><p>Friendly, playful and eager to please.</p><button class="breed-details" data-details="Labrador Retriever|Large|Friendly and outgoing. Benefits from daily exercise, measured meals, training and regular grooming.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Golden Retriever" data-size="large">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/retriever/golden/images/random" alt="Golden Retriever" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">LARGE BREED</span><h3>Golden Retriever</h3><p>Gentle, affectionate and wonderful with families.</p><button class="breed-details" data-details="Golden Retriever|Large|Affectionate and sociable. Needs regular exercise, coat care, companionship and positive training.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Siberian Husky" data-size="large">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/husky/images/random" alt="Siberian Husky" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">LARGE BREED</span><h3>Siberian Husky</h3><p>Energetic, independent and strikingly beautiful.</p><button class="breed-details" data-details="Siberian Husky|Large|An energetic working breed. Requires substantial exercise, secure spaces, companionship and careful consideration of Uganda's warm climate.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Poodle" data-size="medium">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/poodle/medium/images/random" alt="Poodle" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">MEDIUM BREED</span><h3>Poodle</h3><p>Elegant, clever and highly trainable.</p><button class="breed-details" data-details="Poodle|Medium|An intelligent and active breed. Needs regular professional-style coat maintenance, exercise and mental stimulation.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Beagle" data-size="medium">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/beagle/images/random" alt="Beagle" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">MEDIUM BREED</span><h3>Beagle</h3><p>Curious, cheerful and guided by a powerful nose.</p><button class="breed-details" data-details="Beagle|Medium|A curious scent hound. Needs secure outdoor spaces, daily walks, patient training and companionship.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Dachshund" data-size="small">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/dachshund/images/random" alt="Dachshund" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">SMALL BREED</span><h3>Dachshund</h3><p>Brave, curious and full of personality.</p><button class="breed-details" data-details="Dachshund|Small|A lively small hound. Protect its long back by managing jumping and weight, and provide suitable exercise.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Chihuahua" data-size="small">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/chihuahua/images/random" alt="Chihuahua" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">SMALL BREED</span><h3>Chihuahua</h3><p>Small in size, confident and devoted.</p><button class="breed-details" data-details="Chihuahua|Small|A tiny companion dog with a big personality. Needs gentle handling, socialisation, dental care and protection from injury.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Boxer" data-size="large">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/boxer/images/random" alt="Boxer" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">LARGE BREED</span><h3>Boxer</h3><p>Playful, energetic and affectionate.</p><button class="breed-details" data-details="Boxer|Large|An energetic and affectionate companion. Needs exercise, positive training and special attention to heat tolerance.">Discover Breed <span>→</span></button></div>
+    </article>
+
+    <article class="breed-card" data-name="Great Dane" data-size="large">
+      <div class="breed-photo"><img data-dog="https://dog.ceo/api/breed/Greatdane/images/random" alt="Great Dane" loading="lazy"></div>
+      <div class="breed-info"><span class="breed-category">GIANT BREED</span><h3>Great Dane</h3><p>A giant dog known for its gentle nature.</p><button class="breed-details" data-details="Great Dane|Giant|A giant companion breed. Needs adequate space, careful nutrition during growth and veterinary attention to joint and heart health.">Discover Breed <span>→</span></button></div>
+    </article>
+
+  </div>
+  <p id="noBreeds" class="no-breeds" hidden>No breeds found. Try another search.</p>
+  <p class="gallery-note">Breed sizes are general guides. Individual dogs vary, and every dog deserves responsible care.</p>
+</section>
+<div class="breed-modal" id="breedModal" aria-hidden="true">
+  <div class="breed-modal-card" role="dialog" aria-modal="true" aria-labelledby="breedModalTitle">
+    <button type="button" class="breed-modal-close" id="breedModalClose" aria-label="Close">×</button>
+    <span class="gallery-eyebrow">BREED PROFILE</span>
+    <h2 id="breedModalTitle"></h2>
+    <p id="breedModalSize"></p>
+    <p id="breedModalDescription"></p>
+    <button type="button" class="breed-modal-done" id="breedModalDone">Back to Gallery</button>
+  </div>
+</div>
+</main>
+<script src="breeds.js?v=1"></script>
+</body>
+</html>
