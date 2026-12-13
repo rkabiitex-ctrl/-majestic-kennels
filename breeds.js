@@ -1,11 +1,12 @@
 document.addEventListener("DOMContentLoaded",()=>{
   const usedImages=new Set();
-  const excluded=/close.?up|head.?shot|head.?only|portrait|face|puppy|logo|coat.?of.?arms|diagram|drawing|illustration|statue|toy|plush|painting|poster|icon|collage|montage/i;
+  const excluded=/close.?up|head.?shot|head.?only|portrait|face|puppy|logo|coat.?of.?arms|diagram|drawing|illustration|statue|toy|plush|painting|poster|icon|collage|montage|group|pack|litter|multiple|two dogs|three dogs|four dogs|several dogs|dogs together|dog show|dog team/i;
+  const fullBodyClues=/standing|full.?body|whole.?body|side.?view|profile|walking/i;
   const aliases={"Dobermann":["dobermann","doberman"],"Belgian Malinois":["belgian malinois","malinois"]};
   const normalise=value=>value.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
   async function loadPhoto(img){
     const breed=img.dataset.breed,terms=aliases[breed]||[breed.toLowerCase()];
-    for(const query of [`${breed} dog standing full body side view`,`${breed} dog standing`]){
+    for(const query of [`${breed} single dog full body standing side view`,`${breed} one dog standing full length`]){
       try{
         const params=new URLSearchParams({action:"query",format:"json",origin:"*",generator:"search",gsrsearch:query,gsrnamespace:"6",gsrlimit:"30",prop:"imageinfo",iiprop:"url|size|extmetadata",iiurlwidth:"1200"});
         const response=await fetch("https://commons.wikimedia.org/w/api.php?"+params);
@@ -14,7 +15,9 @@ document.addEventListener("DOMContentLoaded",()=>{
         const match=pages.find(page=>{
           const info=page.imageinfo?.[0];if(!info?.thumburl||!info?.descriptionurl||info.width<700||info.height<450)return false;
           const title=normalise(page.title||""),caption=normalise(info.extmetadata?.ImageDescription?.value||"");
-          return terms.some(term=>title.includes(normalise(term))||caption.includes(normalise(term)))&&!excluded.test(title)&&!excluded.test(caption)&&!usedImages.has(info.thumburl);
+          const breedMatch=terms.some(term=>title.includes(normalise(term))||caption.includes(normalise(term)));
+          const fullBodyMatch=fullBodyClues.test(title)||fullBodyClues.test(caption);
+          return breedMatch&&fullBodyMatch&&!excluded.test(title)&&!excluded.test(caption)&&!usedImages.has(info.thumburl);
         });
         if(!match)continue;
         const info=match.imageinfo[0];usedImages.add(info.thumburl);img.src=info.thumburl;img.alt=breed+" — full-body dog photograph";img.classList.add("photo-ready");
