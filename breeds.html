@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#03190f">
 <title>Dog Breed Encyclopedia | Majestic Kennels</title>
 <meta name="description" content="Explore a beautifully curated dog breed encyclopedia with breed photographs, characteristics and care guidance.">
-<link rel="stylesheet" href="breeds.css?v=2">
+<link rel="stylesheet" href="breeds.css?v=3">
 </head>
 <body class="breed-page">
 <header class="breed-page-header">
@@ -18,7 +18,7 @@
   <div class="gallery-heading">
     <span class="gallery-eyebrow">THE MAJESTIC COLLECTION</span>
     <h2>Meet the Dogs</h2>
-    <p>Explore 24 popular breeds found in Uganda and around the world. Discover their character, size and care needs.</p>
+    <p>Explore 25 popular breeds found in Uganda and around the world. Discover their character, size and care needs.</p>
   </div>
 
   <div class="gallery-tools">
@@ -153,7 +153,18 @@
       <div class="breed-photo"><img data-breed="Bull Terrier" alt="Bull Terrier dog" loading="lazy"><span class="photo-loading">Finding a breed photograph…</span></div>
       <div class="breed-info"><span class="breed-category">MEDIUM BREED</span><h3>Bull Terrier</h3><p>A muscular, playful and people-oriented dog that benefits from structured activity and training.</p><button class="breed-details" data-details="Bull Terrier|Medium|A muscular, playful and people-oriented dog that benefits from structured activity and training.">Discover Breed <span>→</span></button></div>
     </article>
+  
+    <article class="breed-card" data-name="French Bulldog" data-size="small">
+      <div class="breed-photo"><img data-breed="French Bulldog" alt="French Bulldog dog" loading="lazy"><span class="photo-loading">Finding a breed photograph…</span></div>
+      <div class="breed-info"><span class="breed-category">SMALL BREED</span><h3>French Bulldog</h3><p>Affectionate, playful and easygoing. Needs careful attention to breathing and heat in warm weather.</p><button class="breed-details" data-details="French Bulldog|Small|An affectionate companion breed. Because of its short muzzle, avoid strenuous exercise in hot weather and seek veterinary advice for breathing concerns.">Discover Breed <span>→</span></button></div>
+    </article>
   </div>
+  <nav class="breed-pagination" id="breedPagination" aria-label="Breed gallery pages">
+    <button type="button" class="page-step" id="previousPage" disabled><span aria-hidden="true">←</span> Previous</button>
+    <div class="page-numbers" id="paginationPages" aria-label="Choose a page"></div>
+    <button type="button" class="page-step" id="nextPage">Next <span aria-hidden="true">→</span></button>
+  </nav>
+  <p class="page-status" id="pageStatus" aria-live="polite">Showing 1–9 of 25 breeds</p>
   <p id="noBreeds" class="no-breeds" hidden>No breeds found. Try another search.</p>
   <p class="gallery-note">Breed sizes are general guides. Individual dogs vary, and every dog deserves responsible care.</p>
 </section>
@@ -168,6 +179,6 @@
   </div>
 </div>
 </main>
-<script src="breeds.js?v=2"></script>
+<script src="breeds.js?v=3"></script>
 </body>
 </html>
