@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded",()=>{
   const photoImages=[...document.querySelectorAll(".breed-photo img[data-breed]")];
   (async()=>{for(const img of photoImages)await loadPhoto(img)})();
 
-  const search=document.getElementById("breedSearch"),filter=document.getElementById("breedFilter"),cards=[...document.querySelectorAll(".breed-card")],empty=document.getElementById("noBreeds");
+  const search=document.getElementById("breedSearch"),filterButtons=[...document.querySelectorAll("[data-size-filter]")],cards=[...document.querySelectorAll(".breed-card")],empty=document.getElementById("noBreeds");\n  let selectedSize="all";
   const previous=document.getElementById("previousPage"),next=document.getElementById("nextPage"),pages=document.getElementById("paginationPages"),status=document.getElementById("pageStatus");
   const pageSize=9;let currentPage=1,filteredCards=cards;
   function renderPagination(){
@@ -81,10 +81,10 @@ document.addEventListener("DOMContentLoaded",()=>{
     empty.hidden=filteredCards.length!==0;
   }
   function goToPage(page){currentPage=page;renderPagination();document.getElementById("breeds").scrollIntoView({behavior:"smooth",block:"start"});}
-  function applyFilters(){const term=search.value.toLowerCase().trim(),size=filter.value;filteredCards=cards.filter(card=>card.dataset.name.toLowerCase().includes(term)&&(size==="all"||card.dataset.size===size));currentPage=1;renderPagination();}
+  function applyFilters(){const term=search.value.toLowerCase().trim(),size=selectedSize;filteredCards=cards.filter(card=>card.dataset.name.toLowerCase().includes(term)&&(size==="all"||card.dataset.size===size));currentPage=1;renderPagination();}\n  filterButtons.forEach(button=>button.addEventListener("click",()=>{selectedSize=button.dataset.sizeFilter;filterButtons.forEach(item=>item.classList.toggle("active",item===button));applyFilters()}));
   previous.addEventListener("click",()=>{if(currentPage>1)goToPage(currentPage-1)});
   next.addEventListener("click",()=>{if(currentPage<Math.ceil(filteredCards.length/pageSize))goToPage(currentPage+1)});
-  search.addEventListener("input",applyFilters);filter.addEventListener("change",applyFilters);renderPagination();
+  search.addEventListener("input",applyFilters);renderPagination();
 
   const modal=document.getElementById("breedModal");
   function closeModal(){modal.classList.remove("open");modal.setAttribute("aria-hidden","true")}
