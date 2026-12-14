@@ -8,8 +8,15 @@ document.addEventListener("DOMContentLoaded",()=>{
     "Great Dane":"Great Dane.jfif",
     "Belgian Malinois":"Belgian Malinois.jfif",
     "Cane Corso":"13K views · 554 reactions _ Giant Cane Corso _ K9 Training — Next Level _ Chapter 43 _ Kanpur Voice (1).jfif",
-    "Bullmastiff":"Are Bullmastiffs Good Guard Dogs_ Traits That Make___.jfif",
-    "English Bulldog":"Puppies.jfif"
+    "Bullmastiff":"344666177743549479 (1).jfif",
+    "English Bulldog":"Puppies.jfif",
+    "Jack Russell Terrier":"Labrador Retriever Lovers _ Cute Labs & Daily Inspiration.jfif",
+    "Pug":"Cuteness overload_.jfif",
+    "English Springer Spaniel":"Dog.jfif",
+    "Chow Chow":"405324035214797514.jfif",
+    "Bull Terrier":"Outragous Fortune.jfif",
+    "Shih Tzu":"Shih Tzu.jfif",
+    "Border Collie":"597008494328598394.jfif"
   };
   const usedImages=new Set();
   const excluded=/close.?up|head.?shot|head.?only|portrait|face|puppy|logo|coat.?of.?arms|diagram|drawing|illustration|statue|toy|plush|painting|poster|icon|collage|montage|group|pack|litter|multiple|two dogs|three dogs|four dogs|several dogs|dogs together|dog show|dog team/i;
