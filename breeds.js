@@ -60,7 +60,8 @@ document.addEventListener("DOMContentLoaded",()=>{
   const photoImages=[...document.querySelectorAll(".breed-photo img[data-breed]")];
   (async()=>{for(const img of photoImages)await loadPhoto(img)})();
 
-  const search=document.getElementById("breedSearch"),filterButtons=[...document.querySelectorAll("[data-size-filter]")],cards=[...document.querySelectorAll(".breed-card")],empty=document.getElementById("noBreeds");\n  let selectedSize="all";
+  const search=document.getElementById("breedSearch"),filterButtons=[...document.querySelectorAll("[data-size-filter]")],cards=[...document.querySelectorAll(".breed-card")],empty=document.getElementById("noBreeds");
+  let selectedSize="all";
   const previous=document.getElementById("previousPage"),next=document.getElementById("nextPage"),pages=document.getElementById("paginationPages"),status=document.getElementById("pageStatus");
   const pageSize=9;let currentPage=1,filteredCards=cards;
   function renderPagination(){
