@@ -77,3 +77,112 @@ body.breed-page{margin:0;background:var(--paper);color:var(--ink);font-family:Ar
 @media(max-width:760px){.breed-page-header{height:auto;min-height:70px;flex-wrap:wrap;justify-content:center;padding:9px 14px}.gallery-nav{width:100%;height:38px;overflow-x:auto;justify-content:flex-start;gap:20px}.gallery-nav a{font-size:11px}.gallery-hero{height:230px}.hero-dog{height:185px;width:34%;opacity:.82}.gallery-heading{padding:12px 14px}.gallery-heading h2{font-size:42px}.gallery-heading p{font-size:12px}.gallery-eyebrow{font-size:11px;padding:6px 16px}.gallery-tools{padding:13px 15px;flex-wrap:wrap;justify-content:center}.gallery-tools input{flex-basis:100%;max-width:none}.size-filters{order:2}.learn-more{order:3;min-width:150px}.breed-grid{padding:0 13px;gap:12px}.breed-card{height:165px;min-height:165px;grid-template-columns:47% 53%}.breed-info{padding:9px}.breed-info h3{font-size:18px}.breed-info p{font-size:11px}.breed-details{font-size:10px}.gallery-footer{flex-wrap:wrap;justify-content:center;text-align:center}.footer-brand{min-width:100%;justify-content:center}.gallery-footer em{white-space:normal;text-align:center}}
 @media(max-width:520px){.breed-grid{grid-template-columns:1fr;max-width:440px}.breed-card{height:180px;min-height:180px;grid-template-columns:48% 52%}.breed-info{padding:12px}.breed-info h3{font-size:20px}.breed-info p{font-size:12px}.gallery-heading h2{font-size:37px}.hero-dog{height:150px;width:30%}.size-filters{gap:6px}.filter-label{width:100%;text-align:center}.size-filter{min-width:50px;padding:0 12px;font-size:12px}.footer-promise{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* MATCHED TO THE MAJESTIC KENNELS DOG COLLECTION REFERENCE */
+:root{--forest:#032719;--forest2:#064027;--gold:#e4bd4e;--gold2:#ffe18a;--cream:#fff8e6;--paper:#f7efd9;--ink:#10291d;--muted:#58665a;--line:#ead9ad}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body.breed-page{margin:0;background:#f7efd9;color:#14291d;font-family:Arial,Helvetica,sans-serif}
+.breed-page-header{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 clamp(18px,4.5vw,68px);background:linear-gradient(100deg,#022316,#063b24 55%,#022316);color:#fff8dd;border-bottom:2px solid #d8b24d;position:relative;z-index:2}
+.brand-mark{display:flex;align-items:center;gap:12px;color:#ffdc75;text-decoration:none;min-width:290px}
+.brand-paw{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:.78;filter:drop-shadow(0 2px 4px #0005)}
+.brand-crown{font-size:19px;line-height:1;color:#ffe18a;margin-bottom:-1px}
+.brand-pawprint{font-size:42px;line-height:1}
+.brand-mark strong{display:block;font:700 27px Georgia,serif;white-space:nowrap;color:#f6d36c}
+.brand-mark small{display:block;text-align:center;font-size:11px;letter-spacing:1.8px;color:#fff0c4;margin-top:3px}
+.gallery-nav{display:flex;align-items:stretch;justify-content:flex-end;gap:clamp(9px,1.7vw,26px);height:100%}
+.gallery-nav a{display:flex;align-items:center;gap:7px;padding:0 2px;color:#fff9e7;text-decoration:none;font-size:14px;font-weight:700;white-space:nowrap;border-bottom:3px solid transparent}
+.gallery-nav a.active,.gallery-nav a:hover{color:#ffdc75;border-bottom-color:#e4bd4e}
+.breed-gallery{padding:0 0 16px;background:linear-gradient(180deg,#fff8e5 0%,#f8f0dc 82%,#fff4d7 100%);position:relative}
+.gallery-hero{height:246px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:
+radial-gradient(ellipse at 50% 48%,#fff8e9 0%,#fff4d9 38%,#e7e8ca 69%,#315c2d 100%),
+linear-gradient(90deg,#244b25,#f7eacb 34%,#fff8e8 50%,#f4e6c8 68%,#214824);border-bottom:2px solid #d9b54f}
+.gallery-hero:before{content:"";position:absolute;inset:0;background:
+linear-gradient(90deg,#092b16a8 0%,#365e2922 23%,#fff7e9d9 39%,#fff7e9d9 61%,#31542622 79%,#082b16a8 100%),
+radial-gradient(ellipse at center,#fffdf0 0%,transparent 68%);z-index:1}
+.hero-dog{position:absolute;bottom:-24px;height:260px;width:32%;object-fit:cover;object-position:center 38%;mix-blend-mode:normal;filter:drop-shadow(0 4px 5px #17230e38)}
+.hero-left{left:0;object-position:center 38%;clip-path:inset(0 0 0 0)}
+.hero-right{right:0;object-position:center 38%}
+.gallery-heading{position:relative;z-index:2;text-align:center;max-width:730px;margin:0 auto;padding:12px 22px}
+.gallery-eyebrow{display:inline-block;padding:7px 27px;margin-bottom:6px;border:1px solid #c69a30;border-radius:30px;background:linear-gradient(180deg,#f8df8c,#c8942b);color:#15331e;font:900 16px Georgia,serif;letter-spacing:1px;box-shadow:0 3px 9px #8c6a2933}
+.gallery-heading h2{font:700 clamp(48px,5.8vw,76px)/.98 Georgia,serif;letter-spacing:-2.5px;color:#07331f;margin:5px 0 12px}
+.gallery-heading p{max-width:680px;margin:0 auto;color:#111d14;font-size:16px;line-height:1.5}
+.gallery-tools{max-width:1500px;margin:0 auto;padding:12px clamp(18px,4.5vw,52px) 16px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.gallery-tools input{height:42px;border:1px solid #e5d8b8;border-radius:28px;background:#fffdf5;color:#25362a;font-size:15px;padding:0 22px;box-shadow:0 3px 9px #25341b12;outline:none;flex:0 1 380px;min-width:160px}
+.gallery-tools input:focus{border-color:#b58c36;box-shadow:0 0 0 3px #d8b64b30}
+.filter-controls{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.filter-label{display:flex;align-items:center;gap:8px;color:#142d1d;font-size:14px;font-weight:800;white-space:nowrap}
+.filter-paw{font-size:20px;color:#073923}
+.size-filter{height:37px;min-width:57px;padding:0 18px;border:1px solid #e5d8b8;border-radius:22px;background:#fffdf5;color:#162c1d;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 2px 5px #27331b12}
+.size-filter:hover,.size-filter.active{background:#073923;color:#fff5d9;border-color:#073923}
+.learn-more{height:40px;min-width:185px;padding:0 22px;border:0;border-radius:25px;background:linear-gradient(90deg,#06351f,#07502e);color:#fff8e6;font-size:13px;font-weight:800;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 3px 8px #173b2525}
+.learn-more:hover{background:#c89936;color:#10291d}
+.breed-grid{max-width:1500px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px;align-items:stretch}
+.breed-card{min-width:0;height:180px;display:grid;grid-template-columns:56% 44%;overflow:hidden;border:1px solid #e5d8b8;border-radius:15px;background:linear-gradient(135deg,#fffdf5,#fbf3df);box-shadow:0 4px 10px #493b1b20;transition:transform .2s,box-shadow .2s}
+.breed-card:hover{transform:translateY(-3px);box-shadow:0 9px 19px #493b1b28}
+.breed-photo{height:100%;min-height:180px;position:relative;overflow:hidden;background:#e5e8d8}
+.breed-photo img{display:block;width:100%;height:100%;min-height:180px;object-fit:cover;object-position:center;background:#e5e8d8;padding:0;opacity:1;transition:transform .4s}
+.breed-card:hover .breed-photo img{transform:scale(1.035)}
+.photo-loading{position:absolute;inset:0;display:grid;place-items:center;padding:12px;text-align:center;color:#657263;font-size:11px;background:#e5e8d8}
+.breed-photo.photo-loaded .photo-loading{display:none}
+.photo-credit{position:absolute;right:7px;bottom:7px;padding:5px 7px;border-radius:12px;background:#092d1ddd;color:white;text-decoration:none;font-size:9px}
+.breed-info{min-width:0;padding:12px 13px 9px;display:flex;flex-direction:column;align-items:flex-start}
+.breed-category{color:#9a7426;font-size:9px;font-weight:900;letter-spacing:1.1px}
+.breed-info h3{font:700 clamp(17px,1.55vw,24px)/1.02 Georgia,serif;margin:5px 0 7px;color:#103722}
+.breed-info p{font-size:clamp(10px,.95vw,14px);line-height:1.3;color:#17251c;margin:0 0 6px;min-height:0;flex:1}
+.breed-details{width:100%;min-height:30px;display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 7px;border:0;border-radius:20px;background:linear-gradient(90deg,#06341f,#0b4a2c);color:white;font-size:11px;font-weight:800;cursor:pointer}
+.breed-details:hover{background:#b78a2d;color:#10291d}
+.breed-details span{font-size:16px;line-height:10px}
+.breed-pagination{max-width:1400px;margin:13px auto 0;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
+.breed-pagination[hidden]{display:none!important}
+.page-step,.page-number{height:34px;min-width:34px;border:1px solid #d8bd70;border-radius:22px;background:#fff9e7;color:#193522;font:700 12px Arial,sans-serif;cursor:pointer}
+.page-step{padding:0 18px;background:#06341f;border-color:#06341f;color:white}
+.page-step:hover:not(:disabled){background:#b78a2d;color:#10291d}
+.page-number.active{background:#d6ad50;color:#17321f;border-color:#c49328;box-shadow:0 2px 6px #9c762b55}
+.page-step:disabled{opacity:.38;cursor:not-allowed}
+.page-status{text-align:center;margin:5px auto 0;color:#727565;font-size:10px}
+.gallery-note{max-width:900px;margin:10px auto 0;text-align:center;color:#727565;font-size:10px;line-height:1.5}
+.no-breeds{text-align:center;padding:30px;color:#536156}
+.gallery-footer{min-height:77px;padding:12px clamp(18px,4vw,55px);display:flex;align-items:center;justify-content:space-between;gap:18px;background:linear-gradient(100deg,#032719,#073b25 58%,#032316);border-top:3px solid #d4ae4d;color:#fff6d7}
+.footer-brand{display:grid;grid-template-columns:34px auto;align-items:center;column-gap:8px;color:#ffdc75}
+.footer-brand>span{grid-row:span 2;font-size:30px}
+.footer-brand strong{font:700 19px Georgia,serif}
+.footer-brand small{font-size:10px;color:#f6e7b8}
+.footer-promise{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;white-space:nowrap}
+.footer-promise span{font-size:23px;color:#ffdc75}
+.gallery-footer em{font:italic 700 14px Georgia,serif;color:#ffdc75;white-space:nowrap}
+.breed-modal{display:none;position:fixed;z-index:30;inset:0;background:#061b12d9;align-items:center;justify-content:center;padding:20px}
+.breed-modal.open{display:flex}
+.breed-modal-card{position:relative;width:min(100%,490px);padding:38px;border:1px solid #c3a36a;border-radius:12px;background:#fff9e7;color:#26332b;box-shadow:0 24px 70px #0005}
+.breed-modal-card h2{font:700 34px Georgia,serif;color:#103722;margin:12px 0}
+.breed-modal-card p{line-height:1.8;color:#58665a;font-size:14px}
+.breed-modal-close{position:absolute;top:10px;right:16px;border:0;background:none;font-size:30px;cursor:pointer;color:#26332b}
+.breed-modal-done{width:100%;margin-top:15px;padding:14px;border:0;border-radius:24px;background:#06341f;color:#fff;font-weight:700;cursor:pointer}
+.breed-card[hidden]{display:none!important}
+@media(max-width:1100px){
+ .breed-page-header{padding:0 22px}.brand-mark{min-width:210px}.brand-mark strong{font-size:22px}
+ .gallery-nav{gap:12px}.gallery-nav a{font-size:12px}
+ .gallery-tools{flex-wrap:wrap;justify-content:center}.gallery-tools input{flex:1 1 260px}
+ .breed-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1000px}
+ .breed-card{height:180px}.breed-info h3{font-size:21px}.breed-info p{font-size:12px}
+}
+@media(max-width:700px){
+ .breed-page-header{height:auto;min-height:72px;flex-wrap:wrap;padding:10px 16px;justify-content:center}
+ .brand-mark{min-width:0}.gallery-nav{width:100%;height:40px;overflow-x:auto;justify-content:flex-start;gap:20px}
+ .gallery-nav a{font-size:11px}.gallery-hero{height:235px}.hero-dog{height:175px;width:34%;opacity:.9}
+ .gallery-heading{padding:12px 15px}.gallery-heading h2{font-size:42px}.gallery-heading p{font-size:12px}
+ .gallery-eyebrow{font-size:12px;padding:6px 15px}.gallery-tools{padding:13px 16px;gap:10px}
+ .gallery-tools input{max-width:none;flex-basis:100%}.filter-controls{width:100%;gap:6px}.filter-label{width:100%;justify-content:center}
+ .size-filter{padding:0 13px}.learn-more{min-width:150px}
+ .breed-grid{padding:0 13px;gap:12px}.breed-card{height:170px;grid-template-columns:48% 52%}
+ .breed-photo,.breed-photo img{min-height:170px}.breed-info{padding:10px}.breed-info h3{font-size:18px}
+ .breed-info p{font-size:11px}.breed-details{font-size:10px}
+ .gallery-footer{flex-wrap:wrap;justify-content:center;text-align:center}.footer-brand{min-width:100%;justify-content:center}
+ .gallery-footer em{white-space:normal;text-align:center}
+}
+@media(max-width:430px){
+ .breed-grid{grid-template-columns:1fr;max-width:410px}.breed-card{height:180px;grid-template-columns:48% 52%}
+ .breed-photo,.breed-photo img{min-height:180px}.breed-info h3{font-size:20px}.breed-info p{font-size:12px}
+ .hero-dog{width:29%;height:155px}.gallery-heading h2{font-size:36px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
