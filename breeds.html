@@ -28,13 +28,15 @@
   </div>
 
   <div class="gallery-tools">
-    <input id="breedSearch" type="search" placeholder="Search for a dog breed...">
-    <select id="breedFilter" aria-label="Filter by dog size">
-      <option value="all">All sizes</option>
-      <option value="small">Small dogs</option>
-      <option value="medium">Medium dogs</option>
-      <option value="large">Large dogs</option>
-    </select>
+    <input id="breedSearch" type="search" placeholder="⌕   Search for a breed..." aria-label="Search dog breeds">
+    <div class="size-filters" role="group" aria-label="Filter by size">
+      <span class="filter-label"><span class="filter-paw">🐾</span> Filter by Size:</span>
+      <button class="size-filter active" type="button" data-size-filter="all">All</button>
+      <button class="size-filter" type="button" data-size-filter="small">Small</button>
+      <button class="size-filter" type="button" data-size-filter="medium">Medium</button>
+      <button class="size-filter" type="button" data-size-filter="large">Large</button>
+    </div>
+    <a class="learn-more" href="index.html#care">🐾 &nbsp; Learn More →</a>
   </div>
 
   <div class="breed-grid" id="breedGrid">
