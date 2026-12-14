@@ -186,3 +186,11 @@ radial-gradient(ellipse at center,#fffdf0 0%,transparent 68%);z-index:1}
  .hero-dog{width:29%;height:155px}.gallery-heading h2{font-size:36px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Size-filter strip: five compact gold-edged pills, as in the reference */
+.size-filters{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.size-filters .filter-label{display:flex;align-items:center;gap:8px;color:#142d1d;font-size:14px;font-weight:800;white-space:nowrap}
+.size-filters .filter-paw{font-size:20px;color:#073923}
+.size-filters .size-filter{height:37px;min-width:57px;padding:0 18px;border:1px solid #e5d8b8;border-radius:22px;background:#fffdf5;color:#162c1d;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 2px 5px #27331b12}
+.size-filters .size-filter:hover,.size-filters .size-filter.active{background:#073923;color:#fff5d9;border-color:#073923}
+@media(max-width:700px){.size-filters{width:100%;gap:6px}.size-filters .filter-label{width:100%;justify-content:center}.size-filters .size-filter{padding:0 13px}}
