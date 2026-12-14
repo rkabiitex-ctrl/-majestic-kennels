@@ -81,7 +81,8 @@ document.addEventListener("DOMContentLoaded",()=>{
     empty.hidden=filteredCards.length!==0;
   }
   function goToPage(page){currentPage=page;renderPagination();document.getElementById("breeds").scrollIntoView({behavior:"smooth",block:"start"});}
-  function applyFilters(){const term=search.value.toLowerCase().trim(),size=selectedSize;filteredCards=cards.filter(card=>card.dataset.name.toLowerCase().includes(term)&&(size==="all"||card.dataset.size===size));currentPage=1;renderPagination();}\n  filterButtons.forEach(button=>button.addEventListener("click",()=>{selectedSize=button.dataset.sizeFilter;filterButtons.forEach(item=>item.classList.toggle("active",item===button));applyFilters()}));
+  function applyFilters(){const term=search.value.toLowerCase().trim(),size=selectedSize;filteredCards=cards.filter(card=>card.dataset.name.toLowerCase().includes(term)&&(size==="all"||card.dataset.size===size));currentPage=1;renderPagination();}
+  filterButtons.forEach(button=>button.addEventListener("click",()=>{selectedSize=button.dataset.sizeFilter;filterButtons.forEach(item=>item.classList.toggle("active",item===button));applyFilters()}));
   previous.addEventListener("click",()=>{if(currentPage>1)goToPage(currentPage-1)});
   next.addEventListener("click",()=>{if(currentPage<Math.ceil(filteredCards.length/pageSize))goToPage(currentPage+1)});
   search.addEventListener("input",applyFilters);renderPagination();
