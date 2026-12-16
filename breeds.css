@@ -233,3 +233,27 @@ radial-gradient(ellipse at center,#fffdf0 0%,transparent 68%);z-index:1}
 @media(max-width:430px){
  .breed-card{grid-template-columns:56% 44%}
 }
+
+/* SITE-WIDE HEADER: identical on Home and Dog Breeds */
+body.breed-page{font-family:'DM Sans',Arial,sans-serif}
+body.breed-page .header{height:84px;min-height:84px;flex-wrap:nowrap;justify-content:space-between;padding:0 6%;background:#f7f5ef;border-bottom:1px solid #e6e0d5;color:#26352b}
+body.breed-page .brand{min-width:0;gap:12px;color:#26352b}
+body.breed-page .seal{width:43px;height:43px;border:1px solid #b99b64;border-radius:50%;display:grid;place-items:center;font:26px 'Playfair Display',Georgia,serif;color:#10291f;position:relative}
+body.breed-page .seal sup{position:absolute;right:-4px;top:0;color:#b99b64;font-size:11px}
+body.breed-page .brand>span:last-child{display:flex;flex-direction:column;gap:4px}
+body.breed-page .brand b{font:700 11px 'DM Sans',Arial,sans-serif;letter-spacing:2px;color:#26352b}
+body.breed-page .brand small{font:400 8px 'DM Sans',Arial,sans-serif;letter-spacing:3px;color:#8a806d}
+body.breed-page .header nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(13px,2vw,28px);height:auto;width:auto;overflow:visible;padding:0;background:transparent;border:0;box-shadow:none;flex-direction:row}
+body.breed-page .header nav a{display:block;padding:0;border:0;color:#4c574d;font:600 10px 'DM Sans',Arial,sans-serif;white-space:nowrap}
+body.breed-page .header nav a:hover,body.breed-page .header nav a.active{color:#a17e49}
+body.breed-page .header nav .contact-nav{padding:12px 16px;border:1px solid #b99b64;color:#10291f;margin:0;text-align:center}
+body.breed-page .menu{display:none}
+@media(max-width:980px){body.breed-page .header{padding:0 4%}body.breed-page .header nav{gap:12px}body.breed-page .header nav a{font-size:9px}}
+@media(max-width:740px){
+ body.breed-page .header{height:72px;min-height:72px;padding:0 6%;flex-wrap:nowrap;justify-content:space-between}
+ body.breed-page .menu{display:block;border:1px solid #d6cdbd;background:transparent;padding:9px 12px;color:#10291f;font-size:18px;cursor:pointer}
+ body.breed-page .header nav{display:none;position:absolute;top:71px;left:0;right:0;width:auto;padding:15px 6% 23px;background:#f7f5ef;border-bottom:1px solid #ded9ce;box-shadow:0 12px 20px #10291f12;align-items:stretch;flex-direction:column;gap:0}
+ body.breed-page .header nav.open{display:flex}
+ body.breed-page .header nav a{padding:13px 0;border-bottom:1px solid #e9e4da;font-size:12px}
+ body.breed-page .header nav .contact-nav{margin-top:12px;padding:13px 15px;border:1px solid #b99b64;text-align:center}
+}
