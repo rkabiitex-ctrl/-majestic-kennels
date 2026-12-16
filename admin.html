@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>Admin Dashboard | Majestic Kennels</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="index.html"><span class="brand-mark">♛</span><span><b>MAJESTIC</b><small>KENNELS · ADMIN</small></span></a>
+  <div class="side-label">WORKSPACE</div>
+  <nav class="side-nav" aria-label="Dashboard navigation">
+    <button class="nav-link active" data-view="overview"><span>⌂</span>Overview</button>
+    <button class="nav-link" data-view="breeds"><span>♧</span>Breeds</button>
+    <button class="nav-link" data-view="puppies"><span>♧</span>Puppies</button>
+    <button class="nav-link" data-view="breeding"><span>✧</span>Breeding & Litters</button>
+    <button class="nav-link" data-view="sales"><span>◇</span>Sales</button>
+    <button class="nav-link" data-view="customers"><span>♙</span>Customers</button>
+    <button class="nav-link" data-view="enquiries"><span>✉</span>Enquiries</button>
+    <button class="nav-link" data-view="education"><span>▤</span>Education & Care</button>
+  </nav>
+  <div class="side-label manage-label">MANAGEMENT</div>
+  <nav class="side-nav">
+    <button class="nav-link" data-view="reports"><span>▥</span>Reports</button>
+    <button class="nav-link" data-view="settings"><span>⚙</span>Settings</button>
+  </nav>
+  <div class="sidebar-bottom"><span class="crown">♛</span><p>BREED WITH PURPOSE.<br><b>CARE WITH HEART.</b></p><a href="index.html">← View public website</a></div>
+</aside>
+<main class="main-area">
+<header class="topbar">
+  <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+  <div><p class="eyebrow">MAJESTIC KENNELS / MANAGEMENT</p><h1 id="pageTitle">Overview</h1></div>
+  <div class="top-actions"><span class="status"><i></i> Admin workspace</span><div class="avatar">MK</div><div class="admin-label"><b>Administrator</b><small>Dashboard preview</small></div></div>
+</header>
+<section class="content" id="content">
+  <section class="welcome-panel">
+    <div><p class="eyebrow gold-text">WELCOME TO YOUR KENNEL</p><h2>Good to see you.</h2><p>Manage your breeding programme, puppies, customers and care resources from one place.</p><span class="welcome-note">MAJESTIC KENNELS · BRED WITH EXCELLENCE</span></div>
+    <div class="welcome-emblem"><span>♛</span><b>MK</b><small>EST. WITH PURPOSE</small></div>
+  </section>
+  <div class="section-heading"><div><p class="eyebrow">AT A GLANCE</p><h2>Business overview</h2></div><span class="muted">Your records will appear here as you add them.</span></div>
+  <section class="stats-grid">
+    <article class="stat-card"><div class="stat-top"><span>Total breeds</span><span class="stat-icon">♧</span></div><strong id="breedCount">0</strong><small>Breed profiles added</small></article>
+    <article class="stat-card"><div class="stat-top"><span>Active puppies</span><span class="stat-icon">♧</span></div><strong id="puppyCount">0</strong><small>Currently listed</small></article>
+    <article class="stat-card"><div class="stat-top"><span>Open enquiries</span><span class="stat-icon">✉</span></div><strong id="enquiryCount">0</strong><small>Awaiting a response</small></article>
+    <article class="stat-card"><div class="stat-top"><span>Upcoming litters</span><span class="stat-icon">✧</span></div><strong id="litterCount">0</strong><small>Scheduled records</small></article>
+  </section>
+  <section class="dashboard-grid">
+    <article class="panel quick-panel"><div class="panel-heading"><div><p class="eyebrow">GET STARTED</p><h3>Quick actions</h3></div><span class="gold-dot"></span></div><div class="quick-grid">
+      <button class="quick-action" data-action="puppies"><span>＋</span><b>Add a puppy</b><small>Create a puppy listing</small></button>
+      <button class="quick-action" data-action="breeds"><span>♧</span><b>Add a breed</b><small>Build your breed library</small></button>
+      <button class="quick-action" data-action="breeding"><span>✧</span><b>Record a litter</b><small>Track a breeding record</small></button>
+      <button class="quick-action" data-action="enquiries"><span>✉</span><b>View enquiries</b><small>Follow up with customers</small></button>
+    </div></article>
+    <article class="panel activity-panel"><div class="panel-heading"><div><p class="eyebrow">LATEST UPDATES</p><h3>Recent activity</h3></div><span class="muted">Live as records are added</span></div><div class="empty-activity"><span>✧</span><b>Your activity will appear here</b><p>When you add puppies, breeds or enquiries, recent updates will be listed here.</p></div></article>
+  </section>
+  <section class="panel setup-panel"><div><p class="eyebrow">YOUR NEXT STEP</p><h3>Set up your kennel workspace</h3><p>Add your real breeds and puppy records to begin. You can update details as your breeding programme grows.</p></div><button class="primary-btn" data-action="puppies">＋ Add your first puppy</button></section>
+  <p class="footnote">Dashboard interface preview. Connect a secure backend and administrator sign-in before entering private customer or business records.</p>
+</section>
+</main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="admin.js"></script>
+</body></html>
